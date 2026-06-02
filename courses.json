@@ -28,5 +28,17 @@
     "year": "2026",
     "semester": "1",
     "grade": "A0"
+  },
+  {
+    "course_name": "일본어기초",
+    "year": "2025",
+    "semester": "1",
+    "grade": "B+"
+  },
+  {
+    "course_name": "중국어기초",
+    "year": "2025",
+    "semester": "2",
+    "grade": "B+"
   }
 ]
